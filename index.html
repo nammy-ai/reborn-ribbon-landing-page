@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>【Reborn ribbon】</title>
+    <!-- Tailwind CSS CDNの読み込み -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome (アイコン用) の読み込み -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <!-- Interフォントの指定 -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            /* 暖かみのあるエレガントなオフホワイトの背景 */
+            background-color: #fffdfc; 
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-pink': '#f472b6', // ダスティローズ (CTAボタン、アクセント)
+                        'primary-hover': '#ec4899', // ホバー時の色 (少し濃いピンク)
+                        'secondary-background': '#fffdfc', // 非常に明るいウォームオフホワイト
+                        'footer-dark': '#374151', // ダークスレートグレー (フッター)
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="min-h-screen flex flex-col antialiased">
+
+    <!-- ナビゲーションバー (シンプル) -->
+    <header class="p-4 bg-white shadow-md">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-primary-pink hover:text-primary-hover transition duration-300">
+                【Reborn ribbon】
+            </a>
+            <!-- ナビゲーションとインスタグラムアイコン -->
+            <nav class="hidden sm:flex items-center space-x-4">
+                <a href="#features" class="text-gray-600 hover:text-primary-pink transition duration-300">サービス一覧</a>
+                <a href="#contact" class="text-gray-600 hover:text-primary-pink transition duration-300">お問い合わせ</a>
+                
+                <!-- Instagram 1 (アイコン) -->
+                <a href="https://www.instagram.com/reborn_ribbon_n" target="_blank" class="text-primary-pink hover:text-primary-hover text-xl transition duration-300 ml-4" aria-label="Instagram Reborn Ribbon">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <!-- Instagram 2 (アイコン) -->
+                <a href="https://www.instagram.com/handmade_design_ai" target="_blank" class="text-primary-pink hover:text-primary-hover text-xl transition duration-300" aria-label="Instagram Handmade Design AI">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ヒーローセクション (ダスティローズ系に更新) -->
+    <main class="flex-grow flex items-center justify-center p-4">
+        <div class="text-center max-w-4xl mx-auto py-16 px-6 bg-white rounded-xl shadow-2xl transition duration-500 hover:shadow-primary-pink/30 border-t-8 border-primary-pink">
+            <!-- キャッチフレーズ -->
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-gray-900 mb-6 leading-tight">
+                あなたの<span class="text-primary-pink">「好き」と「ビジネス」</span>つなげる、新しいクリエイティブ体験。
+            </h1>
+
+            <!-- サービスの説明 (内容変更なし) -->
+            <p class="text-lg sm:text-xl text-gray-700 mb-10 max-w-3xl mx-auto">
+                Reborn ribbonは、クリエイティブなスキルアップ（教室）、具現化支援（デザイン）、未来への応用（AI）の3つの柱で、お客様の夢と課題解決をサポートします。
+            </p>
+
+            <!-- メインCTAボタン -->
+            <a href="https://reborn-ribbon.jp/" 
+               class="inline-block px-10 py-4 text-lg font-bold text-white bg-primary-pink rounded-full shadow-xl hover:bg-primary-hover transform hover:scale-105 transition duration-300 ease-in-out cursor-pointer"
+               aria-label="サービスの詳細を見る">
+                詳細を見てみる <i class="fas fa-arrow-alt-circle-right ml-2"></i>
+            </a>
+        </div>
+    </main>
+    
+    <!-- 特徴セクション (具体的なサービス内容に更新) -->
+    <section id="features" class="py-16 bg-secondary-background">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">提供中の主要サービス</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- サービス 1: ハンドメイド教室 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg transform transition duration-300 hover:scale-[1.02] hover:shadow-2xl border-b-4 border-primary-pink">
+                    <div class="text-primary-pink text-4xl mb-4">
+                        <i class="fas fa-hands-holding"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">1. ハンドメイド教室</h3>
+                    <p class="text-gray-600">初心者からプロを目指す方まで。リボンの資格取得、手作り市出展の相談など、多岐にわたる手作りの技術を少人数制で丁寧に指導します。</p>
+                </div>
+                
+                <!-- サービス 2: クリエイティブ・デザイン＆プロデュース -->
+                <div class="bg-white p-8 rounded-xl shadow-lg transform transition duration-300 hover:scale-[1.02] hover:shadow-2xl border-b-4 border-primary-pink">
+                    <div class="text-primary-pink text-4xl mb-4">
+                        <i class="fas fa-magic"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">2. クリエイティブ・デザイン＆プロデュース</h3>
+                    <p class="text-gray-600">ホームページ制作、SNS活用、印刷物デザイン（ロゴ・バナー等）企業・ショップ様用デザイン制作、ウエディング等イベントのコンセプト設計・動画制作とプロデュースまでご提案します。</p>
+                </div>
+                
+                <!-- サービス 3: AIコンサル＆ワーク -->
+                <div class="bg-white p-8 rounded-xl shadow-lg transform transition duration-300 hover:scale-[1.02] hover:shadow-2xl border-b-4 border-primary-pink">
+                    <div class="text-primary-pink text-4xl mb-4">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">3. AIコンサル＆ワーク</h3>
+                    <p class="text-gray-600">最新のAIツール活用法、ビジネスへの導入コンサルティング、画像生成AIワークショップ、動画制作など、技術を「使える」知識に変えます。</p>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+    
+    <!-- お問い合わせセクションの追加 -->
+    <section id="contact" class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6">お問い合わせ</h2>
+            <p class="text-lg text-gray-600 mb-8">
+                サービス内容に関するご質問、お見積もり依頼など、お気軽にお問い合わせください。
+            </p>
+            <div class="bg-secondary-background p-8 rounded-xl shadow-lg border border-primary-pink/30">
+                <p class="text-xl font-semibold text-gray-800 mb-4">
+                    メールでのお問い合わせ
+                </p>
+                <!-- メールアドレスを修正済み -->
+                <a href="mailto:nammy214@gmail.com" 
+                   class="text-2xl font-bold text-primary-pink hover:text-primary-hover transition duration-300 break-all">
+                    nammy214@gmail.com
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ショップサイトCTAセクション -->
+    <section id="shop-cta" class="py-20 bg-white border-t border-gray-100">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold text-gray-800 mb-8">ショップサイトへのご案内</h2>
+            <p class="text-lg text-gray-600 mb-10">
+                ハンドメイド作品の購入、最新のレッスン・イベント開催情報など、より詳しい内容はショップサイトでご覧いただけます。
+            </p>
+            <!-- ショップサイトCTAボタン -->
+            <a href="https://reborn-ribbon.jp/" 
+               class="inline-block px-12 py-4 text-xl font-bold text-white bg-primary-pink rounded-full shadow-2xl hover:bg-primary-hover transform hover:scale-105 transition duration-300 ease-in-out cursor-pointer"
+               target="_blank"
+               aria-label="ショップサイトへ">
+                くわしくはこちら <i class="fas fa-external-link-alt ml-3"></i>
+            </a>
+        </div>
+    </section>
+
+
+    <!-- フッター -->
+    <footer class="p-6 bg-footer-dark text-white mt-auto">
+        <div class="max-w-7xl mx-auto text-center">
+            <!-- Social Media Icons (リンク修正済み) -->
+            <div class="flex justify-center space-x-6 mb-4">
+                <!-- Instagram 1 -->
+                <a href="https://www.instagram.com/reborn_ribbon_n" target="_blank" class="text-white hover:text-primary-pink text-2xl transition duration-300" aria-label="Instagram Reborn Ribbon">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <!-- Instagram 2 -->
+                <a href="https://www.instagram.com/handmade_design_ai" target="_blank" class="text-white hover:text-primary-pink text-2xl transition duration-300" aria-label="Instagram Handmade Design AI">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+
+            <!-- メールアドレスを修正済み -->
+            <p class="text-xs text-gray-400 mb-2">
+                お問い合わせ: <a href="mailto:nammy214@gmail.com" class="text-white hover:text-primary-pink transition duration-300">nammy214@gmail.com</a>
+            </p>
+            <p class="text-sm">© 2025 Reborn ribbon. All rights reserved. | プライバシーポリシー</p>
+        </div>
+    </footer>
+
+</body>
+</html>
